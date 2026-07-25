@@ -3,14 +3,62 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>BTHome Monitor – Support</title>
+    <title>BTHome Monitor for iOS – Support &amp; FAQ</title>
+    <meta
+      name="description"
+      content="Support and FAQ for BTHome Monitor, the iOS app that discovers nearby BTHome BLE sensors, charts their history, shows them in Lock Screen and Home Screen widgets, and forwards readings by webhook."
+    />
+    <link rel="canonical" href="https://www.tangerinium.nz/bthome/" />
 
     <!-- Favicons / app icons -->
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="manifest" href="/site.webmanifest" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/bthome/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="/bthome/site.webmanifest" />
     <meta name="theme-color" content="#0a7cff" />
+
+    <!-- App Store listing -->
+    <meta name="apple-itunes-app" content="app-id=6752530680" />
+
+    <!-- Social sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Tangerinium" />
+    <meta
+      property="og:title"
+      content="BTHome Monitor for iOS – Support &amp; FAQ"
+    />
+    <meta
+      property="og:description"
+      content="Discover nearby BTHome BLE sensors, chart their history, put them on your Lock Screen and Home Screen, and forward readings by webhook."
+    />
+    <meta property="og:url" content="https://www.tangerinium.nz/bthome/" />
+    <meta
+      property="og:image"
+      content="https://www.tangerinium.nz/bthome/og-image.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="BTHome Monitor app icon beside the words Widgets, History, Webhooks, ABRP"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="BTHome Monitor for iOS – Support &amp; FAQ"
+    />
+    <meta
+      name="twitter:description"
+      content="Discover nearby BTHome BLE sensors, chart their history, put them on your Lock Screen and Home Screen, and forward readings by webhook."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.tangerinium.nz/bthome/og-image.png"
+    />
 
     <style>
       :root {
@@ -41,6 +89,7 @@
         background: var(--bg);
         color: var(--fg);
         line-height: 1.55;
+        overflow-wrap: break-word;
       }
       .wrap {
         max-width: 760px;
@@ -119,86 +168,304 @@
         </div>
       </header>
 
-      <div class="card">
-        <h2>Features</h2>
-        <ul>
-          <li>
-            Discovers and displays nearby BTHome BLE sensors in real time.
-          </li>
-          <li>Supports BTHome V1 / BTHome V2 standards.</li>
-          <li>
-            Forwards readings to your preferred endpoint through webhooks.
-          </li>
-          <li>
-            Runs efficiently in the background so you never miss an update.
-          </li>
-        </ul>
+      <main>
+        <section class="card" aria-labelledby="features">
+          <h2 id="features">Features</h2>
+          <ul>
+            <li>
+              Discovers and displays nearby BTHome BLE sensors in real time.
+            </li>
+            <li>Supports BTHome V1 / BTHome V2 standards.</li>
+            <li>
+              <strong>Home Screen widgets</strong> — small and medium widgets
+              showing up to four measurements from a single device.
+            </li>
+            <li>
+              <strong>Lock Screen widgets</strong> — circular gauges for
+              percentages, a centre value you choose, and automatic min/max
+              markers on numeric readings.
+            </li>
+            <li>
+              <strong>History charts</strong> — numeric sensor values plotted
+              over time, kept on your device.
+            </li>
+            <li>
+              <strong>Activity</strong> — a timeline of changes to binary
+              sensors.
+            </li>
+            <li>
+              <strong>Per-device control</strong> — show or hide individual
+              measurements, choose how much detail to keep, and set how long
+              history is retained.
+            </li>
+            <li>
+              <strong>Webhooks</strong> — forward readings to your own endpoint,
+              or to A Better Route Planner (ABRP) as live vehicle telemetry,
+              choosing exactly which measurements each webhook sends.
+            </li>
+            <li>
+              Runs efficiently in the background so you never miss an update.
+            </li>
+          </ul>
 
-        <div class="cta">
-          <a
-            href="https://apps.apple.com/us/app/bthome-monitor/id6752530680?itscg=30200&itsct=apps_box_badge&mttnsubad=6752530680"
-            style="display: inline-block"
-          >
-            <img
-              src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1758844800"
-              alt="Download on the App Store"
-              style="
-                width: 245px;
-                height: 82px;
-                vertical-align: middle;
-                object-fit: contain;
-              "
-            />
-          </a>
-        </div>
-      </div>
+          <div class="cta">
+            <a
+              href="https://apps.apple.com/us/app/bthome-monitor/id6752530680?itscg=30200&itsct=apps_box_badge&mttnsubad=6752530680"
+              style="display: inline-block"
+            >
+              <img
+                src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us?releaseDate=1758844800"
+                alt="Download on the App Store"
+                style="
+                  width: 245px;
+                  height: 82px;
+                  vertical-align: middle;
+                  object-fit: contain;
+                "
+              />
+            </a>
+            <div class="muted" style="font-size: 0.95rem">
+              <a
+                href="https://apps.apple.com/us/app/bthome-monitor/id6752530680"
+                >BTHome Monitor on the App Store</a
+              >
+            </div>
+          </div>
+        </section>
 
-      <div class="card">
-        <h2>Get Help</h2>
-        <p>
-          Questions, issues, or feedback? Email us at
-          <a
-            href="mailto:accounts&#64;tangerinium.nz?subject=BTHome Monitor Support"
-            >accounts (dot) tangerinium (dot) nz</a
-          >
-        </p>
-      </div>
+        <section class="card" aria-labelledby="get-help">
+          <h2 id="get-help">Get Help</h2>
+          <p>
+            Questions, issues, or feedback? Email us at
+            <a
+              href="mailto:accounts&#64;tangerinium.nz?subject=BTHome Monitor Support"
+              >accounts (dot) tangerinium (dot) nz</a
+            >
+          </p>
+        </section>
 
-      <div class="card">
-        <h2>FAQ</h2>
-        <p>
-          <strong>Why don’t I see any devices?</strong><br />
-          Ensure Bluetooth is enabled and the nearby sensors use the BTHome
-          protocol.
-        </p>
-        <p>
-          <strong>Can I relay data to another service?</strong><br />
-          Yes—set a webhook URL in the app’s settings to send sensor updates.
-        </p>
-      </div>
+        <section class="card" aria-labelledby="faq">
+          <h2 id="faq">FAQ</h2>
+          <p>
+            <strong>Why don’t I see any devices?</strong><br />
+            Ensure Bluetooth is enabled and the nearby sensors use the BTHome
+            protocol.
+          </p>
+          <p>
+            <strong>How do I add and customise a widget?</strong><br />
+            Add it to your Home Screen or Lock Screen the usual way, then touch
+            and hold it to edit its options: which device it tracks, which
+            measurements it shows—up to four on small and medium Home Screen
+            widgets—and, for Lock Screen gauges, which value sits in the centre.
+          </p>
+          <p>
+            <strong>Why doesn’t my widget update straight away?</strong><br />
+            iOS rate limits widget refreshes heavily, so widgets deliberately
+            use a low level of detail to cut the number of refresh cycles
+            needed. Each widget shows how long ago it last updated—open the app
+            for the live reading.
+          </p>
+          <p>
+            <strong>Can I hide measurements I don’t care about?</strong><br />
+            Yes. Open that device’s settings and switch off anything you don’t
+            want under Measurements.
+          </p>
+          <p>
+            <strong>What does the Detail setting do?</strong><br />
+            It sets how precisely each device’s readings are recorded: Low,
+            Balanced or Maximum. A lower setting rounds readings so small
+            fluctuations don’t register as a change, which avoids unnecessary
+            webhook calls and history writes. Maximum passes the raw value
+            through every time.
+          </p>
+          <p>
+            <strong>How do I keep a history of readings?</strong><br />
+            Retain History is set per device and defaults to Off. Choose how
+            long to keep readings in that device’s settings and its numeric
+            measurements are charted over time under History. Everything stays
+            on your device—Clear History empties a single device, and Clear All
+            Data under Settings › Data Management removes every device and its
+            history.
+          </p>
+          <p>
+            <strong>What is Activity?</strong><br />
+            A timeline shown under History listing changes to that device’s
+            binary sensors—plugged in, charging, switched on—with the time each
+            change was seen.
+          </p>
+          <p>
+            <strong>How do I keep scanning when I’m not in the app?</strong
+            ><br />
+            Turn on Background Listening under Settings › Listening &amp; Power.
+          </p>
+          <p>
+            <strong>Can I relay data to another service?</strong><br />
+            Yes. Go to Settings › Webhooks and tap + to add one: Generic posts
+            updates to an endpoint you choose, and ABRP sends them to A Better
+            Route Planner. Each webhook has its own Enabled switch, a Test
+            action so you can check it before relying on it, and a list where
+            you tick exactly which measurements from which devices it sends. You
+            can set up more than one.
+          </p>
+          <p>
+            <strong>How do I send data to A Better Route Planner?</strong>
+          </p>
+          <ol>
+            <li>
+              Create a Telemetry API key at
+              <a
+                href="https://abetterrouteplanner.com/home/app/api-keys/telemetry"
+                >abetterrouteplanner.com/home/app/api-keys/telemetry</a
+              >.
+            </li>
+            <li>
+              In ABRP, go to Vehicle › Edit connections (under Live Data) and
+              choose Generic under the In-car live data heading to get your API
+              Token.
+            </li>
+            <li>
+              In BTHome Monitor, go to Settings › Webhooks, tap +, choose ABRP
+              and enter the API Token and API Key.
+            </li>
+            <li>
+              Tap Test to confirm it works, switch Enabled on, and tick the
+              measurements you want sent.
+            </li>
+          </ol>
+        </section>
 
-      <div class="card">
-        <h2>Terms of Use</h2>
-        <ul>
-          <li>The app is provided “as is” without warranties of any kind.</li>
-          <li>
-            You are responsible for how you use the app and any webhooks you
-            configure.
-          </li>
-          <li>
-            We are not liable for data loss, misuse, or damages arising from use
-            of the app.
-          </li>
-          <li>
-            Terms may be updated; continued use means you accept the latest
-            version.
-          </li>
-        </ul>
-      </div>
+        <section class="card" aria-labelledby="terms">
+          <h2 id="terms">Terms of Use</h2>
+          <ul>
+            <li>The app is provided “as is” without warranties of any kind.</li>
+            <li>
+              You are responsible for how you use the app and any webhooks you
+              configure.
+            </li>
+            <li>
+              We are not liable for data loss, misuse, or damages arising from
+              use of the app.
+            </li>
+            <li>
+              Terms may be updated; continued use means you accept the latest
+              version.
+            </li>
+          </ul>
+        </section>
+      </main>
 
       <footer class="muted">
         <a href="privacy.html">Privacy Policy</a>
       </footer>
     </div>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "BTHome Monitor",
+            "operatingSystem": "iOS",
+            "applicationCategory": "UtilitiesApplication",
+            "description": "Discovers nearby BTHome BLE sensors, charts their history, shows them in Lock Screen and Home Screen widgets, and forwards readings by webhook, including A Better Route Planner telemetry.",
+            "url": "https://www.tangerinium.nz/bthome/",
+            "image": "https://www.tangerinium.nz/bthome/og-image.png",
+            "installUrl": "https://apps.apple.com/us/app/bthome-monitor/id6752530680",
+            "sameAs": "https://apps.apple.com/us/app/bthome-monitor/id6752530680",
+            "publisher": {
+              "@type": "Organization",
+              "name": "Tangerinium",
+              "url": "https://www.tangerinium.nz/"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Why don’t I see any devices?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ensure Bluetooth is enabled and the nearby sensors use the BTHome protocol."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I add and customise a widget?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Add it to your Home Screen or Lock Screen the usual way, then touch and hold it to edit its options: which device it tracks, which measurements it shows—up to four on small and medium Home Screen widgets—and, for Lock Screen gauges, which value sits in the centre."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why doesn’t my widget update straight away?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "iOS rate limits widget refreshes heavily, so widgets deliberately use a low level of detail to cut the number of refresh cycles needed. Each widget shows how long ago it last updated—open the app for the live reading."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I hide measurements I don’t care about?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Open that device’s settings and switch off anything you don’t want under Measurements."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What does the Detail setting do?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It sets how precisely each device’s readings are recorded: Low, Balanced or Maximum. A lower setting rounds readings so small fluctuations don’t register as a change, which avoids unnecessary webhook calls and history writes. Maximum passes the raw value through every time."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I keep a history of readings?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Retain History is set per device and defaults to Off. Choose how long to keep readings in that device’s settings and its numeric measurements are charted over time under History. Everything stays on your device—Clear History empties a single device, and Clear All Data under Settings › Data Management removes every device and its history."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is Activity?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A timeline shown under History listing changes to that device’s binary sensors—plugged in, charging, switched on—with the time each change was seen."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I keep scanning when I’m not in the app?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Turn on Background Listening under Settings › Listening & Power."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I relay data to another service?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Go to Settings › Webhooks and tap + to add one: Generic posts updates to an endpoint you choose, and ABRP sends them to A Better Route Planner. Each webhook has its own Enabled switch, a Test action so you can check it before relying on it, and a list where you tick exactly which measurements from which devices it sends. You can set up more than one."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I send data to A Better Route Planner?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "1. Create a Telemetry API key at abetterrouteplanner.com/home/app/api-keys/telemetry. 2. In ABRP, go to Vehicle › Edit connections (under Live Data) and choose Generic under the In-car live data heading to get your API Token. 3. In BTHome Monitor, go to Settings › Webhooks, tap +, choose ABRP and enter the API Token and API Key. 4. Tap Test to confirm it works, switch Enabled on, and tick the measurements you want sent."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </body>
 </html>
