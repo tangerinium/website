@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -85,7 +85,12 @@
       }
       body {
         margin: 0;
-        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        font-family:
+          system-ui,
+          -apple-system,
+          Segoe UI,
+          Roboto,
+          sans-serif;
         background: var(--bg);
         color: var(--fg);
         line-height: 1.55;
@@ -177,29 +182,29 @@
             </li>
             <li>Supports BTHome V1 / BTHome V2 standards.</li>
             <li>
-              <strong>Home Screen widgets</strong> — small and medium widgets
+              <strong>Home Screen widgets</strong> - small and medium widgets
               showing up to four measurements from a single device.
             </li>
             <li>
-              <strong>Lock Screen widgets</strong> — circular gauges for
+              <strong>Lock Screen widgets</strong> - circular gauges for
               percentages, a centre value you choose, and automatic min/max
               markers on numeric readings.
             </li>
             <li>
-              <strong>History charts</strong> — numeric sensor values plotted
+              <strong>History charts</strong> - numeric sensor values plotted
               over time, kept on your device.
             </li>
             <li>
-              <strong>Activity</strong> — a timeline of changes to binary
+              <strong>Activity</strong> - a timeline of changes to binary
               sensors.
             </li>
             <li>
-              <strong>Per-device control</strong> — show or hide individual
+              <strong>Per-device control</strong> - show or hide individual
               measurements, choose how much detail to keep, and set how long
               history is retained.
             </li>
             <li>
-              <strong>Webhooks</strong> — forward readings to your own endpoint,
+              <strong>Webhooks</strong> - forward readings to your own endpoint,
               or to A Better Route Planner (ABRP) as live vehicle telemetry,
               choosing exactly which measurements each webhook sends.
             </li>
@@ -253,16 +258,16 @@
           </p>
           <p>
             <strong>How do I add and customise a widget?</strong><br />
-            Add it to your Home Screen or Lock Screen the usual way, then touch
-            and hold it to edit its options: which device it tracks, which
-            measurements it shows—up to four on small and medium Home Screen
-            widgets—and, for Lock Screen gauges, which value sits in the centre.
+            Add it the usual way, then press and hold it to choose which
+            device it tracks and which measurements it shows. Home Screen
+            widgets show up to four measurements; Lock Screen gauges let you
+            pick which value sits in the centre.
           </p>
           <p>
             <strong>Why doesn’t my widget update straight away?</strong><br />
             iOS rate limits widget refreshes heavily, so widgets deliberately
             use a low level of detail to cut the number of refresh cycles
-            needed. Each widget shows how long ago it last updated—open the app
+            needed. Each widget shows how long ago it last updated-open the app
             for the live reading.
           </p>
           <p>
@@ -280,18 +285,10 @@
           </p>
           <p>
             <strong>How do I keep a history of readings?</strong><br />
-            Retain History is set per device and defaults to Off. Choose how
-            long to keep readings in that device’s settings and its numeric
-            measurements are charted over time under History. Everything stays
-            on your device—Clear History empties a single device, and Clear All
-            Data under Settings › Data Management removes every device and its
-            history.
-          </p>
-          <p>
-            <strong>What is Activity?</strong><br />
-            A timeline shown under History listing changes to that device’s
-            binary sensors—plugged in, charging, switched on—with the time each
-            change was seen.
+            Turn on Retain History in a device’s settings and choose how long
+            to keep readings-it’s off by default. Numeric measurements are then
+            charted under History. Clear All Data under Settings › Data
+            Management removes everything.
           </p>
           <p>
             <strong>How do I keep scanning when I’m not in the app?</strong
@@ -300,12 +297,8 @@
           </p>
           <p>
             <strong>Can I relay data to another service?</strong><br />
-            Yes. Go to Settings › Webhooks and tap + to add one: Generic posts
-            updates to an endpoint you choose, and ABRP sends them to A Better
-            Route Planner. Each webhook has its own Enabled switch, a Test
-            action so you can check it before relying on it, and a list where
-            you tick exactly which measurements from which devices it sends. You
-            can set up more than one.
+            Go to Settings › Webhooks and tap + to add a Generic webhook.
+            Sensors to include can be specified for each webhook.
           </p>
           <p>
             <strong>How do I send data to A Better Route Planner?</strong>
@@ -332,6 +325,18 @@
               measurements you want sent.
             </li>
           </ol>
+          <p>
+            For a good balance of accuracy and battery use, we recommend sending
+            updates every 10 seconds with the resolution set to Medium, and
+            including these sensors:
+          </p>
+          <ul>
+            <li>Battery (Display SOC) — % (uint8, 0x01)</li>
+            <li>Odometer — count (uint32, 0x3E)</li>
+            <li>Power — watts (sint32, 0x5C)</li>
+            <li>Battery charging — (uint8, 0x16)</li>
+            <li>AC connected — plug (uint8, 0x24)</li>
+          </ul>
         </section>
 
         <section class="card" aria-labelledby="terms">
@@ -395,7 +400,7 @@
                 "name": "How do I add and customise a widget?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Add it to your Home Screen or Lock Screen the usual way, then touch and hold it to edit its options: which device it tracks, which measurements it shows—up to four on small and medium Home Screen widgets—and, for Lock Screen gauges, which value sits in the centre."
+                  "text": "Add it the usual way, then press and hold it to choose which device it tracks and which measurements it shows. Home Screen widgets show up to four measurements; Lock Screen gauges let you pick which value sits in the centre."
                 }
               },
               {
@@ -403,7 +408,7 @@
                 "name": "Why doesn’t my widget update straight away?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "iOS rate limits widget refreshes heavily, so widgets deliberately use a low level of detail to cut the number of refresh cycles needed. Each widget shows how long ago it last updated—open the app for the live reading."
+                  "text": "iOS rate limits widget refreshes heavily, so widgets deliberately use a low level of detail to cut the number of refresh cycles needed. Each widget shows how long ago it last updated-open the app for the live reading."
                 }
               },
               {
@@ -427,15 +432,7 @@
                 "name": "How do I keep a history of readings?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Retain History is set per device and defaults to Off. Choose how long to keep readings in that device’s settings and its numeric measurements are charted over time under History. Everything stays on your device—Clear History empties a single device, and Clear All Data under Settings › Data Management removes every device and its history."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "What is Activity?",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "A timeline shown under History listing changes to that device’s binary sensors—plugged in, charging, switched on—with the time each change was seen."
+                  "text": "Turn on Retain History in a device’s settings and choose how long to keep readings-it’s off by default. Numeric measurements are then charted under History. Clear All Data under Settings › Data Management removes everything."
                 }
               },
               {
@@ -451,7 +448,7 @@
                 "name": "Can I relay data to another service?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Yes. Go to Settings › Webhooks and tap + to add one: Generic posts updates to an endpoint you choose, and ABRP sends them to A Better Route Planner. Each webhook has its own Enabled switch, a Test action so you can check it before relying on it, and a list where you tick exactly which measurements from which devices it sends. You can set up more than one."
+                  "text": "Go to Settings › Webhooks and tap + to add a Generic webhook. Sensors to include can be specified for each webhook."
                 }
               },
               {
